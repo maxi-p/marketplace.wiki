@@ -1,0 +1,24 @@
+User:
+ - Login
+    - [Require] Register
+ - Register
+ - View Products
+    - [Extend] View individual product
+ - View individual product
+    - [Extend] Buy Product
+ - Buy Product
+    - [Include] Login
+ - View User Page
+ - View Current User Page
+    - [Include] Login
+    - [Extend] Edit Current User Settings/Profile
+ - Edit Current User Settings/Profile
+ - Create Product
+    - [Include] Login
+    - [Realize] Sell Product
+ - Sell Product
+ - View Product (Selling)
+    - [Require] Create Product
+    - [Extend] Edit Product
+ - Edit Product
+ - View About Us page
