@@ -1,10 +1,5 @@
 Welcome to the marketplace wiki!
 
-This is a Test
-
-Test is Test
-
-La 
-La
+[[Website Pages | ]]
 
 [[ERD is here |ERD]]
